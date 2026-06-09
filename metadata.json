@@ -1,0 +1,6 @@
+{
+  "name": "SaaS Company Expense Hub",
+  "description": "AI-powered Company Expense Management System for Indian businesses with automated Gemini OCR extraction, GST compliance, audits, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

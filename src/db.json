@@ -1,0 +1,49 @@
+{
+  "expenses": [
+    {
+      "date": "2026-06-08",
+      "description": "Manual log: Internet claims",
+      "amount": 2000,
+      "category": "Internet",
+      "status": "Pending",
+      "paymentMethod": "UPI",
+      "vendorName": "KAVYA",
+      "invoiceNumber": "INV-2026-234",
+      "gstAmount": 6.2,
+      "gstNumber": "02365HFUE678902",
+      "employeeName": "Rahul Verma",
+      "confidenceScore": 1,
+      "isSuspicious": false,
+      "suspiciousReason": "",
+      "isDuplicate": false,
+      "id": "EXP-4557"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Manual log: Internet claims",
+      "amount": 200,
+      "category": "Internet",
+      "status": "Pending",
+      "paymentMethod": "UPI",
+      "vendorName": "k",
+      "invoiceNumber": "INV-4U93-233",
+      "gstAmount": 2.2,
+      "gstNumber": "32NJNRRJJ23",
+      "employeeName": "Priya Sharma",
+      "confidenceScore": 1,
+      "isSuspicious": false,
+      "suspiciousReason": "",
+      "isDuplicate": false,
+      "id": "EXP-2690"
+    }
+  ],
+  "settings": {
+    "companyName": "Nev Infotech Pvt Ltd",
+    "gstNumber": "29AABCN3288L1Z9",
+    "registeredState": "Karnataka",
+    "monthlyBudget": 350000,
+    "fyStartMonth": "April",
+    "monthlyRevenue": 750000,
+    "yearlyRevenue": 9000000
+  }
+}
